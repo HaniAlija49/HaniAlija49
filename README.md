@@ -1,11 +1,22 @@
-👋 Hello there! I'm Hani Alija, a passionate beginner in the world of web development, exploring the endless possibilities of coding. With a hunger for learning and a knack for problem-solving, I'm diving headfirst into HTML, CSS, and JavaScript to craft captivating and user-friendly websites.
+# Hi, I'm Hani Alija
 
-🌱 My journey into the realm of coding began with a curiosity that quickly turned into a full-blown fascination. Every line of code I write is a step forward in my quest to master the art of web development. Whether I'm tinkering with responsive designs or delving into the intricacies of backend development, I approach each challenge with enthusiasm and determination.
+I'm a full-stack software engineer in Skopje, North Macedonia. I work at RLDatix on enterprise healthcare software, mostly with C#, .NET, Angular and AWS.
 
-💻 With experience in technologies such as HTML, CSS, JavaScript, Bootstrap, Tailwind, and a dash of React, I'm constantly expanding my toolkit to create dynamic and engaging web experiences. Additionally, I've dabbled in C# .NET, PHP Laravel, and Java Springboot, broadening my horizons and exploring the diverse landscape of software development.
+Outside of work I build web apps and AI tools from first idea to live product.
 
-🎓 Currently, I'm a CS student in my third year at South East European University, consistently maintaining high grades above 9. I'm eagerly seeking potential internships to further enhance my skills and gain real-world experience in the field.
+## Things I've built
 
-🚀 As I continue to grow and evolve as a developer, I'm eager to contribute to open-source projects, collaborate with like-minded individuals, and push the boundaries of what's possible with code. Let's connect, collaborate, and code the future together! 💻✨
+- **[PersistQ](https://www.persistq.com/)**: a memory layer for AI agents, with semantic search, a REST API, a TypeScript SDK and an MCP server. [Code](https://github.com/HaniAlija49/persistQ)
+- **Brisk**: an AI receptionist for barbershops that takes bookings by voice, chat or WhatsApp. Built in a weekend with Endrit Ambari and Feyyaz Idriz. Second place at Automate Something 2026.
+- **[Zanatly](https://zanatly.vercel.app)**: a web app for finding contractors, with job requests, messaging and reviews. Code: [frontend](https://github.com/HaniAlija49/zanatli-frontend), [backend](https://github.com/HaniAlija49/zanatli-backend)
 
-Feel free to connect with me on GitHub and explore my journey in coding! 🌟 (https://github.com/HaniAlija49) 🚀
+## What I work with
+
+- **Backend:** C#, .NET, ASP.NET Core, Node.js
+- **Frontend:** TypeScript, Angular, React, Next.js
+- **Data:** SQL Server, MongoDB, Elasticsearch
+- **Infrastructure:** AWS, Kubernetes, Docker, Terraform
+
+## Have a project in mind?
+
+Message me on [LinkedIn](https://www.linkedin.com/in/hani-alija-4a13b129b).

@@ -7,7 +7,7 @@ Outside of work I build web apps and AI tools from first idea to live product.
 ## Things I've built
 
 - **[PersistQ](https://www.persistq.com/)**: a memory layer for AI agents, with semantic search, a REST API, a TypeScript SDK and an MCP server. [Code](https://github.com/HaniAlija49/persistQ)
-- **Brisk**: an AI receptionist for barbershops that takes bookings by voice, chat or WhatsApp. Built in a weekend with Endrit Ambari and Feyyaz Idriz. Second place at Automate Something 2026.
+- **Brisk**: an AI receptionist for barbershops that takes bookings by voice, chat or WhatsApp.
 - **[Zanatly](https://zanatly.vercel.app)**: a web app for finding contractors, with job requests, messaging and reviews. Code: [frontend](https://github.com/HaniAlija49/zanatli-frontend), [backend](https://github.com/HaniAlija49/zanatli-backend)
 
 ## What I work with

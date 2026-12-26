@@ -10,7 +10,17 @@ Curiosity, plus HTML, CSS and JavaScript. Then a dash of React, some Laravel, so
 
 I joined **RLDatix** as an Associate Software Developer, and today I'm a **Software Engineer** there, working on enterprise healthcare software. The student who was tinkering with responsive designs now spends his days on distributed systems, with C#, .NET, Angular, AWS and Kubernetes.
 
-### 🚀 What I build after hours
+### 🤖 Down the AI engineering rabbit hole
+
+Then I got hooked on AI agents, and even more on the **harness** around them: the tools, memory, checks and limits that turn a clever model into something you can leave running overnight. Some of what I've been building:
+
+- 🏭 **A software factory:** a team of agents that research, write the spec, code, test and review, twice a day on a schedule. A separate safety check looks at every change, and the risky ones wait for me.
+- 🛡️ **Guardrails that aren't AI:** plain scripts that watch deploys, raise alerts and enforce the rules, installed where the agents can't loosen them through their own code changes.
+- 📟 **Remote control for coding agents:** start, watch and schedule Claude Code and Codex sessions from my phone, running on my own server.
+- 🔌 **MCP servers:** so agents can use real tools and real data.
+- 🧪 **Long-running agents:** an experiment with an agent that keeps its own memory, decides when to wake up, and has a watchdog keeping an eye on it.
+
+### 🚀 What else I build after hours
 
 I like taking something people do by hand every day and making software do it. Things like:
 
@@ -23,6 +33,8 @@ I like taking something people do by hand every day and making software do it. T
 ### 🧰 What's in the toolbox now
 
 C# · .NET · TypeScript · Angular · React · Next.js · Flutter · SQL Server · MongoDB · Elasticsearch · AWS · Docker · Kubernetes · Terraform
+
+**AI engineering:** Claude Code · Codex · MCP · multi-agent workflows · agent memory · guardrails · semantic search
 
 ### 🤝 What's next
 

@@ -1,22 +1,29 @@
-# Hi, I'm Hani Alija
+# 👋 Hello there! I'm Hani Alija
 
-I'm a full-stack software engineer in Skopje, North Macedonia. I work at RLDatix on enterprise healthcare software, mostly with C#, .NET, Angular and AWS.
+A while ago, this page said I was *"a passionate beginner in the world of web development"*, a third-year CS student looking for an internship. A few things have happened since then. 😄
 
-Outside of work I build web apps and AI tools from first idea to live product.
+### 🌱 Where it started
 
-## Things I've built
+Curiosity, plus HTML, CSS and JavaScript. Then a dash of React, some Laravel, some Spring Boot, and C#/.NET, which is the one that stuck. My older repos are still here, and I'm leaving them up because they're part of the story.
 
-- **[PersistQ](https://www.persistq.com/)**: a memory layer for AI agents, with semantic search, a REST API, a TypeScript SDK and an MCP server. [Code](https://github.com/HaniAlija49/persistQ)
-- **Brisk**: an AI receptionist for barbershops that takes bookings by voice, chat or WhatsApp.
-- **[Zanatly](https://zanatly.vercel.app)**: a web app for finding contractors, with job requests, messaging and reviews. Code: [frontend](https://github.com/HaniAlija49/zanatli-frontend), [backend](https://github.com/HaniAlija49/zanatli-backend)
+### 💼 Where it took me
 
-## What I work with
+I joined **RLDatix** as an Associate Software Developer, and today I'm a **Software Engineer** there, working on enterprise healthcare software. The student who was tinkering with responsive designs now spends his days on distributed systems, with C#, .NET, Angular, AWS and Kubernetes.
 
-- **Backend:** C#, .NET, ASP.NET Core, Node.js
-- **Frontend:** TypeScript, Angular, React, Next.js
-- **Data:** SQL Server, MongoDB, Elasticsearch
-- **Infrastructure:** AWS, Kubernetes, Docker, Terraform
+### 🚀 What I build after hours
 
-## Have a project in mind?
+I like taking something people do by hand every day and making software do it. Things like:
 
-Message me on [LinkedIn](https://www.linkedin.com/in/hani-alija-4a13b129b).
+- 💈 An AI receptionist for barbershops that picks up the phone while the barber's hands are busy, books the customer, and offers cancelled slots to the waitlist. Built with two teammates in one weekend, and it won us second place at a hackathon. 🥈
+- 🧠 Memory for AI agents, so they can look up what they learned before
+- 🔨 A way for people to find contractors, send job requests and leave reviews
+- 📱 Mobile apps that are fast and work offline
+- 🌐 Websites for local businesses
+
+### 🧰 What's in the toolbox now
+
+C# · .NET · TypeScript · Angular · React · Next.js · Flutter · SQL Server · MongoDB · Elasticsearch · AWS · Docker · Kubernetes · Terraform
+
+### 🤝 What's next
+
+More building, and hopefully some of it with you. Got an idea, or something in your business that still gets done by hand? [Message me on LinkedIn](https://www.linkedin.com/in/hani-alija-4a13b129b) and let's make it real. ✨
